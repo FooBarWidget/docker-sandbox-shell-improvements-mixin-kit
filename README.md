@@ -15,6 +15,9 @@ Many [official Docker Sandbox base kits (v3)](https://docs.docker.com/ai/sandbox
   - Navigation and editing: auto indenting, line numbers, smart home key
   - Interface: scroll bar, minibar with column position
   - Convenience: persisting search and file position history
+- Configures `less` as default pager.
+  - Fixes programs such as `apt` nagging that no pager is configured.
+  - Configures this pager to interpret ANSI color codes, so that paging colored output works properly.
 - `ls` shows colors and displays humanized file sizes (2K, 55M, 2G) instead of bytes.
 - `htop` hides threads by default.
 
