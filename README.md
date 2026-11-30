@@ -33,8 +33,8 @@ Then in your `sbxenv.yaml`:
 
 ```yaml
 kits:
-  # Replace 'v1.1.0' with the latest Git tag
-  - source: "git+https://github.com/FooBarWidget/docker-sandbox-shell-improvements-mixin-kit.git#ref=v1.1.0"
+  # Replace 'v1.2.0' with the latest Git tag
+  - source: "git+https://github.com/FooBarWidget/docker-sandbox-shell-improvements-mixin-kit.git#ref=v1.2.0"
     args:
       bash_prompt_pwd_basename: "true" # default: "false"
 ```
