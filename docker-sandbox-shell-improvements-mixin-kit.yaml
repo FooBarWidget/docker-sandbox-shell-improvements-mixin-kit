@@ -4,6 +4,9 @@ kind: mixin
 
 displayName: Base kit shell improvements
 
+provides:
+  - "shell-improvements@1"
+
 args:
   bash_prompt_pwd_basename:
     default: "false"
